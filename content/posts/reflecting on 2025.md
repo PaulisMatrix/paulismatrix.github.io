@@ -12,7 +12,7 @@ Professionally, I have grown so much. From a tech support role at the start of m
 I get to collaborate with some truly brilliant folks, work on the latest and cutting edge developments in the data sciency and engg thingies and there is always something new to learn.
 
 It’s fun but also quite engaging and requires dedication, which I think is a privilege. I’m glad people can count on me now to get shit done. I feel seen, which has been a major boost to my self-esteem issues that I’ve always struggled with.
-The imposter syndrome is still there. Don’t think it ever leaves and I think that’s good because it acts as a catalyst to push you a bit, to go the extra mile. I’m a firm believer of "You can always do things."
+The imposter syndrome is still there. Don’t think it ever leaves and I think that’s good because it acts as a catalyst to push you a bit, to go the extra mile. I’m a firm believer of "You can always just do things."
 
 I took my first and one of many international trips this year as well. Finally went out of my comfort zone, met a lot of interesting folks along the way, and made some awesome memories with them.
 
