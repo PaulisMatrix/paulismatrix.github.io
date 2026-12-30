@@ -144,7 +144,7 @@ export const ContentIndex: QuartzEmitterPlugin<Partial<Options>> = (opts) => {
           // actually uses it. we only keep it in the index as we need it
           // for the RSS feed
           delete content.description
-          delete content.date
+          // keep `date`: the Explorer's sortFn uses it to order posts by timestamp
           return [slug, content]
         }),
       )

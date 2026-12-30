@@ -52,6 +52,22 @@ export const defaultContentPageLayout: PageLayout = {
           const omit = new Set(["oss", "tags", "hosting","projects"])
           return !omit.has(node.displayName.toLowerCase())
         },
+        sortFn: (a, b) => {
+          // folders first, then files
+          if (a.isFolder !== b.isFolder) return a.isFolder ? -1 : 1
+
+          // files: newest first (swap to `da - db` for oldest first)
+          if (!a.isFolder && !b.isFolder) {
+            const da = a.data?.date ? new Date(a.data.date).getTime() : 0
+            const db = b.data?.date ? new Date(b.data.date).getTime() : 0
+            if (da !== db) return db - da
+          }
+          // folders, or equal/missing dates: alphabetical
+          return a.displayName.localeCompare(b.displayName, undefined, {
+            numeric: true,
+            sensitivity: "base",
+          })
+        },
         order: ["filter", "map", "sort"],
       }
     ),

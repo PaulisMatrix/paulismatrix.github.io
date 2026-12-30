@@ -1,3 +1,37 @@
 @use "./base.scss";
 
 // put your custom CSS here!
+
+// spacing between post titles in the left sidebar explorer
+.explorer-content ul li > a {
+  display: block;
+  margin-bottom: 0.6rem;
+}
+
+// let the mouse wheel reach the scrollable explorer list: the nested folder
+// lists use `overflow: hidden` (for the collapse animation), which swallows
+// wheel events. `clip` still clips but is not a scroll container.
+.explorer-content .folder-outer > ul {
+  overflow: clip;
+  min-height: 0;
+}
+
+// thin, subtle scrollbar for the explorer list, pushed toward the sidebar's right
+// edge (negative margin + matching padding keeps the titles' width unchanged)
+.explorer-content > ul {
+  scrollbar-width: thin;
+  scrollbar-color: var(--lightgray) transparent;
+  margin-right: -1.25rem;
+  padding-right: 1.25rem;
+
+  &::-webkit-scrollbar {
+    width: 4px;
+  }
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  &::-webkit-scrollbar-thumb {
+    background: var(--lightgray);
+    border-radius: 2px;
+  }
+}

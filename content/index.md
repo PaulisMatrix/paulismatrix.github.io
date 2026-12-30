@@ -5,12 +5,9 @@ description: my personal blog about distributed systems, databases and random ra
 publish: true
 ---
 
-  I'm a software engineer working at [Gojek/Goto](https://www.gojek.io/) in the Data Science Platform and Engineering team.
+  Building chat and voice agents and workflows at [Gojek/Goto](https://www.gojek.io/) in AI Products team.
   
-  Currently hacking on AI Agents at work to enhance customer support experience. 
-  
-  My interests(in no particular order) lie in distributed systems, databases, infra, mythology, sci-fi, 
-  world history - ([goodreads](https://www.goodreads.com/user/show/149694972-rushikesh)) and now GPUs. > > 
+  My interests(in no particular order) lie in distributed systems, databases, infra, world history, psychology - ([goodreads](https://www.goodreads.com/user/show/149694972-rushikesh)) and now GPUs. > > 
   
   
   Hiee, Yup, that's me fixing tests!!(IKR) 
