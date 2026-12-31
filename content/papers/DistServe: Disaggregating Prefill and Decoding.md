@@ -1,6 +1,7 @@
 ---
 tags:
   - pil
+  - inference
 publish: true
 date: 2026-12-28
 description: DisServe - Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving. 

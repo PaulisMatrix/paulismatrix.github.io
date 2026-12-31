@@ -3,7 +3,7 @@ import * as Plugin from "./quartz/plugins"
 
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "dbmusings",
+    pageTitle: "ruminations",
     enableSPA: true,
     enablePopovers: true,
     analytics: null,
@@ -15,9 +15,9 @@ const config: QuartzConfig = {
       fontOrigin: "googleFonts",
       cdnCaching: true,
       typography: {
-        header: "Open Sans",
-        body: "Poppins",
-        code: "Monospace",
+        header: { name: "Inter", weights: [600, 700] },
+        body: { name: "Inter", weights: [400, 600, 700] },
+        code: "JetBrains Mono",
       },
       colors: {
         lightMode: {
